@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EasyTalk AI 支援中心</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fffaf4;
+        --surface: #ffffff;
+        --text: #38291e;
+        --subtext: #77695d;
+        --line: #eadfd4;
+        --brand: #ff9e57;
+        --brand-soft: #fff0e3;
+        --accent: #cb6f2b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at top left, #ffe9d6 0, rgba(255, 233, 214, 0) 30%),
+          linear-gradient(180deg, #fffaf6 0%, #fff5ea 100%);
+        color: var(--text);
+        font-family:
+          "Segoe UI",
+          "PingFang TC",
+          "Noto Sans TC",
+          sans-serif;
+        line-height: 1.75;
+      }
+
+      .wrap {
+        margin: 0 auto;
+        max-width: 880px;
+        padding: 32px 20px 64px;
+      }
+
+      .hero {
+        background: rgba(255, 255, 255, 0.82);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(234, 223, 212, 0.95);
+        border-radius: 28px;
+        box-shadow: 0 18px 50px rgba(115, 79, 44, 0.08);
+        padding: 28px 24px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 999px;
+        background: var(--brand-soft);
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 8px 14px;
+      }
+
+      h1 {
+        font-size: clamp(32px, 6vw, 52px);
+        line-height: 1.08;
+        margin: 18px 0 10px;
+      }
+
+      .lead {
+        color: var(--subtext);
+        font-size: 17px;
+        margin: 0;
+      }
+
+      .cards {
+        display: grid;
+        gap: 18px;
+        margin-top: 24px;
+      }
+
+      section {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        box-shadow: 0 8px 30px rgba(115, 79, 44, 0.05);
+        padding: 24px 22px;
+      }
+
+      h2 {
+        font-size: 24px;
+        margin: 0 0 10px;
+      }
+
+      h3 {
+        font-size: 18px;
+        margin: 0 0 8px;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      .footer {
+        color: var(--subtext);
+        font-size: 14px;
+        margin-top: 28px;
+        text-align: center;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      @media (max-width: 640px) {
+        .wrap {
+          padding: 18px 14px 40px;
+        }
+
+        .hero,
+        section {
+          border-radius: 22px;
+          padding: 20px 18px;
+        }
+
+        h2 {
+          font-size: 21px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <div class="badge">EasyTalk AI</div>
+        <h1>支援中心</h1>
+        <p class="lead">
+          這裡整理了「英文句子學習」MVP 版本的常見問題與聯絡方式。
+        </p>
+      </header>
+
+      <div class="cards">
+        <section>
+          <h2>常見問題</h2>
+
+          <h3>1. 為什麼翻譯沒有成功？</h3>
+          <ul>
+            <li>請先確認網路是否正常</li>
+            <li>請確認目前翻譯次數是否足夠</li>
+            <li>請確認輸入內容是否超出系統限制</li>
+          </ul>
+
+          <h3 style="margin-top: 18px">2. 我的句子有沒有同步到雲端？</h3>
+          <p>目前 MVP 版本以本機使用為主，資料預設保存在你的裝置上。</p>
+
+          <h3 style="margin-top: 18px">3. 為什麼我換手機後資料不見了？</h3>
+          <p>目前版本尚未提供正式帳號同步功能，因此資料不會自動同步到新裝置。</p>
+
+          <h3 style="margin-top: 18px">4. 支援哪些語言？</h3>
+          <ul>
+            <li>英語</li>
+            <li>日語</li>
+            <li>韓語</li>
+            <li>西班牙語</li>
+            <li>越南語</li>
+            <li>中文</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>聯絡方式</h2>
+          <p>如需協助，請來信：</p>
+          <ul>
+            <li>Email：<a href="mailto:tm131488@gmail.com">tm131488@gmail.com</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>版本說明</h2>
+          <p>目前為 MVP 初版，後續版本將持續改善：</p>
+          <ul>
+            <li>帳號系統</li>
+            <li>跨裝置同步</li>
+            <li>正式購買流程</li>
+            <li>更多自訂學習功能</li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="footer">EasyTalk AI · 英文句子學習</p>
+    </main>
+  </body>
+</html>
